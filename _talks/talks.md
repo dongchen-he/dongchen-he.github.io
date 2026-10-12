@@ -12,6 +12,7 @@ redirect_from:
 Conferences
 ======
 ***
+* European Commission, Directorate-General for Competition (Invited Presentation), Brussels October 2026 
 * BSE Summer Forum (Applied Industrial Organization), Barcelona June 2026
 * ASSA IAEE, Philadelphia Jan 2026
 * EEA, Bordeaux August 2025
